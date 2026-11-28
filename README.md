@@ -4,8 +4,8 @@ This archive collects machine-checked Lean 4 proofs, counterexamples, and reduct
 
 ## Browse the archive
 
-- Proofs and disproofs of conjectures, including Lean formalizations of known results. [Proof](Proof/)
-- Reductions that turn a problem into smaller proof obligations. [Reduction](Reduction/)
+- Proofs and disproofs of conjectures, including Lean formalizations of known results. [Proof](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/tree/main/Proof)
+- Reductions that turn a problem into smaller proof obligations. [Reduction](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/tree/main/Reduction)
 
 ## Selected results
 
