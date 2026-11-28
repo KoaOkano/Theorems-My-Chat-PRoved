@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite this archive when referring to the collection. For individual results, cite the mathematical source and the upstream Lean submission."
+type: dataset
+title: "Lean 4 proofs and reductions from Left to Solve"
+authors:
+  - family-names: "Okano"
+    given-names: "Koa"
+abstract: "An archive of merged Lean 4 proofs, disproofs, and reductions submitted to Left to Solve, including formalizations of published results."
+repository-code: "https://github.com/KoaOkano/Theorems-My-Chat-PRoved"
+url: "https://github.com/KoaOkano/Theorems-My-Chat-PRoved"
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "theorem proving"
+  - "mathematics"
+  - "OEIS"
+  - "combinatorics"
+  - "number theory"
+  - "Left to Solve"
