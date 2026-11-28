@@ -65,6 +65,10 @@ For `a(1)=1` and `a(n)=⌊n/2⌋−a(⌊n/2⌋)` for `n ≥ 2`, the error satisf
 
 At `n=29`, the proposed ceiling formula for the largest periodic partial quotient of `√(3ⁿ−1)` gives `16,568,689`. The continued-fraction period contains `16,568,690`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A077627%20-%20exception%20to%20the%20continued-fraction%20ceiling%20formula.lean) · [Merged PR #13078](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13078)
 
+### A088276 · A decimal suffix with no prime exponent
+
+The suffix `r=162207` is coprime to `10` and is `0 mod 3`. For every integer `k ≥ 0`, `10^k+r` has a proper divisor among `11`, `101`, `73`, and `137`, so it is composite. The sequence entry is therefore `0` and there are no prime-producing exponents, refuting both predictions for this suffix. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A088276%20-%20a%20decimal%20suffix%20with%20no%20prime%20exponent.lean) · [Merged PR #13411](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13411)
+
 ### A092674 · Nonnegative constant terms of a polynomial recurrence
 
 Set `P₁=X` and, for `n ≥ 2`, set `Pₙ=binom(n+1,2)−Σ(1≤i<n) ⌊n/i⌋Pᵢ`. The constant coefficient of `Pₙ` is nonnegative for every `n ≥ 1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A092674%20-%20nonnegative%20polynomial%20constant%20terms.lean) · [Merged PR #13345](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13345)
