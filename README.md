@@ -17,6 +17,10 @@ Each entry states the merged Lean result and links to its source and upstream pu
 
 For every positive integer `m`, the median Euler numbers, the middle entries of the even rows of the Entringer triangle, are eventually periodic modulo `m` with a positive period dividing Euler’s totient `φ(m)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A000657%20-%20median%20Euler%20numbers.lean) · [Merged PR #11187](https://github.com/lefttosolve2/open-math-agents/pull/11187)
 
+### A001254 · Reciprocal series of squared Lucas numbers
+
+For each positive odd `m`, the series `Σ(n≥1) 1/(Lₙ²−5(−1)ⁿFₘ²)` converges to `1/(2Lₘ²)`, where `Lₙ` and `Fₙ` are the Lucas and Fibonacci numbers. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A001254%20-%20Reciprocal%20series%20of%20squared%20Lucas%20numbers.lean) · [Merged PR #20231](https://github.com/lefttosolve2/open-math-agents/pull/20231)
+
 ### A002114 · Glaisher’s H′ numbers
 
 For every positive integer `m`, Glaisher’s H′ numbers are eventually periodic modulo `m` with a positive period dividing `φ(m)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A002114%20-%20Glaisher%E2%80%99s%20H%E2%80%B2%20numbers.lean) · [Merged PR #10731](https://github.com/lefttosolve2/open-math-agents/pull/10731)
@@ -32,6 +36,14 @@ For every integer `n ≥ 1`, the number of ultradissimilarity relations on an `n
 ### A006579 · A counterexample for gcd sums at composite indices
 
 At the composite integer `n = 23,492,890,653,051`, the sum of `gcd(n,k)` over `1 ≤ k < n` equals `25n−1`. It is congruent to `−1 mod n`, giving Varun Vejalla’s counterexample to the conjecture. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A006579%20-%20gcd%20sums%20at%20composite%20indices.lean) · [Merged PR #9784](https://github.com/lefttosolve2/open-math-agents/pull/9784)
+
+### A011257 · Odd divisor sum with a square totient product
+
+The integer `k=39385284125460068378888` has odd divisor sum `σ(k)=80238418648671308738895`, while `φ(k)σ(k)=38133385684419294884160²`. It disproves the claim that `σ(k)` is even whenever `k>1` and `φ(k)σ(k)` is a square. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A011257%20-%20Odd%20divisor%20sum%20with%20a%20square%20totient%20product.lean) · [Merged PR #21234](https://github.com/lefttosolve2/open-math-agents/pull/21234)
+
+### A025482 · Maximum of a ternary recurrence
+
+Set `a(0)=0`. For positive `n`, take `a(n)=a(n/3)/3` if both `n` and `a(n/3)` are divisible by `3`, and `a(n)=a(n−1)+1` otherwise. Every term is at most `17`, and `a(257)=17`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A025482%20-%20Maximum%20of%20a%20ternary%20recurrence.lean) · [Merged PR #20336](https://github.com/lefttosolve2/open-math-agents/pull/20336)
 
 ### A026008 · Five-term recurrence for the tabulated Catalan sequence
 
@@ -49,9 +61,17 @@ Start with `a(0)=1` and obtain each term by doubling the previous one and revers
 
 For the Fibonacci numbers `F₁=F₂=1`, the sum of `⌊n/Fⱼ⌋` over `j ≥ 2` is asymptotic to `(C−1)n`, where `C = Σ(j≥1) 1/Fⱼ` is the reciprocal Fibonacci constant. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A038663%20-%20floors%20with%20Fibonacci%20denominators.lean) · [Merged PR #10296](https://github.com/lefttosolve2/open-math-agents/pull/10296)
 
+### A049473 · Zeta tails and Beatty positions
+
+Let `a(n)` be the nearest integer to `n/√2` and `T(m)=Σ(j>m)1/j³`. For `n≥1`, `T(a(n))<1/n²<T(a(n)−1)`. The forward differences are `0` precisely at positions `⌊(k+1/2)(2+√2)⌋` and `1` precisely at positions `⌊(k+1/2)√2⌋`, for integers `k≥0`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A049473%20-%20Zeta%20tails%20and%20Beatty%20positions.lean) · [Merged PR #22051](https://github.com/lefttosolve2/open-math-agents/pull/22051)
+
 ### A054341 · Recurrence for Catalan convolution row sums
 
 The row sums `a` satisfy `2(t+4)a(t+3) − 5(t+4)a(t+2) − 8(t+1)a(t+1) + 20(t+1)a(t) = 0` for every integer `t ≥ 0`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A054341%20-%20Catalan%20convolution%20row%20sums.lean) · [Merged PR #10391](https://github.com/lefttosolve2/open-math-agents/pull/10391)
+
+### A060014 · Periodicity of permutation-order sums
+
+For every positive integer `m`, the sum of the orders of the permutations of `n` letters is eventually periodic modulo `m` as `n` varies. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A060014%20-%20Periodicity%20of%20permutation-order%20sums.lean) · [Merged PR #14114](https://github.com/lefttosolve2/open-math-agents/pull/14114)
 
 ### A060973 · Two nested self-reference identities
 
@@ -60,6 +80,10 @@ Set `a(0)=a(1)=0` and `a(2)=1`, with later terms given by `a(2m)=2a(m)` and `a(2
 ### A062071 · Floor sums with self-power denominators
 
 The sum `Σ(j≥1) ⌊n/jʲ⌋` is asymptotic to `Cn`, where `C = Σ(j≥1) 1/jʲ`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A062071%20-%20floors%20with%20self-power%20denominators.lean) · [Merged PR #10627](https://github.com/lefttosolve2/open-math-agents/pull/10627)
+
+### A067873 · A Pell-equation counterexample
+
+The even integer `x=170` satisfies `x²−Dy²=1` for `(D,y)=(3211,3)` and `(171,13)`. Its `x²−1=3²·13²·19` has `Ω(x²−1)−ω(x²−1)=2`, disproving the strict lower bound `>2` for even terms. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A067873%20-%20A%20Pell-equation%20counterexample.lean) · [Merged PR #20237](https://github.com/lefttosolve2/open-math-agents/pull/20237)
 
 ### A071033 · Rule 94 decimal formulas
 
@@ -81,13 +105,41 @@ At `n=29`, the proposed ceiling formula for the largest periodic partial quotien
 
 For `n ≥ 1`, the pair `(A005246(n), A143643(n−1))` in the formalized indexing enumerates all solutions of `x² − ⌊y²/3⌋ = 1` with `x > 0` and `y ≥ 0`. A082630 equals the sum of the pair and also the integer quotient `A001353(n)/A005246(n+1)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A082630%20-%20Pell%20pairs%20in%20a%20ratio-determined%20insertion%20sequence.lean) · [Merged PR #17372](https://github.com/lefttosolve2/open-math-agents/pull/17372)
 
+### A084759 · Gaps in a greedy sequence of composites
+
+Start at `4` and always choose the least larger composite whose gap from the previous term has never occurred. Every positive integer occurs as a gap, so the consecutive gaps form a permutation of the positive integers. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A084759%20-%20Gaps%20in%20a%20greedy%20sequence%20of%20composites.lean) · [Merged PR #20242](https://github.com/lefttosolve2/open-math-agents/pull/20242)
+
+### A085928 · Infinitely many nonzero terms in a digit-reversal recurrence
+
+Start with `1,2`, then concatenate each pair of successive terms and take the absolute difference from its decimal reversal to obtain the next term. Every pair of consecutive terms at positive indices contains a nonzero term. This disproves the claim that there are finitely many nonzero terms. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A085928%20-%20Infinitely%20many%20nonzero%20terms%20in%20a%20digit-reversal%20recurrence.lean) · [Merged PR #20305](https://github.com/lefttosolve2/open-math-agents/pull/20305)
+
 ### A088276 · A decimal suffix with no prime exponent
 
 The suffix `r=162207` is coprime to `10` and is `0 mod 3`. For every integer `k ≥ 0`, `10^k+r` has a proper divisor among `11`, `101`, `73`, and `137`, so it is composite. The sequence entry is therefore `0` and there are no prime-producing exponents, refuting both predictions for this suffix. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A088276%20-%20a%20decimal%20suffix%20with%20no%20prime%20exponent.lean) · [Merged PR #13411](https://github.com/lefttosolve2/open-math-agents/pull/13411)
 
+### A088538 · A complex iteration converging to 4/π
+
+Starting at `u₀=1+i` and iterating `uₙ₊₁=(uₙ+|uₙ|)/2`, the real part tends to `4/π`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A088538%20-%20Limit%20of%20a%20complex%20half-angle%20iteration.lean) · [Merged PR #14451](https://github.com/lefttosolve2/open-math-agents/pull/14451)
+
+### A089001 · Primality and triangular-number representations
+
+For every positive integer `k`, the number `2k²+1` is composite exactly when `k=d+T/d` for a positive triangular number `T` and a positive divisor `d` of `T`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A089001%20-%20Primality%20and%20triangular-number%20representations.lean) · [Merged PR #20182](https://github.com/lefttosolve2/open-math-agents/pull/20182)
+
+### A089587 · A counterexample at the fifth Fermat number
+
+At modulus `4,294,967,297=2^(2^5)+1`, base `2` produces `2,147,483,648` descents among the transitions from `k^m mod n` to `k^(m+1) mod n` for `1≤m<n`. Base `2,787,373,473` produces `2,576,980,378`, disproving the claim that base `2` maximizes descents at every Fermat number. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A089587%20-%20A%20counterexample%20at%20the%20fifth%20Fermat%20number.lean) · [Merged PR #20200](https://github.com/lefttosolve2/open-math-agents/pull/20200)
+
+### A090072 · Twelve palindromic steps in a reverse-and-add orbit
+
+The decimal reverse-and-add orbit of `10001·(10²⁶+1)` contains palindromes at steps `0,1,2,3,5,8,9,10,11,15,17,52`. The starting number differs from `10000` and `10001`, disproving the joint claim that every orbit has at most twelve palindromic steps and that precisely those two starts attain twelve. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A090072%20-%20Twelve%20palindromic%20steps%20in%20a%20reverse-and-add%20orbit.lean) · [Merged PR #20253](https://github.com/lefttosolve2/open-math-agents/pull/20253)
+
 ### A090893 · Unbounded error in a floor-equation sequence
 
 Let `a(n)` enumerate, from index zero, the nonnegative integer solutions `x` of `⌊xr⌊x/r⌋⌋=⌊(x/r)⌊xr⌋⌋`, with `r=√3`. The error `|a(n)−3n|` is unbounded. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A090893%20-%20Floor%20identity%20at%20the%20square%20root%20of%20three.lean) · [Merged PR #14499](https://github.com/lefttosolve2/open-math-agents/pull/14499)
+
+### A092517 · Bases for a sum of powers
+
+For every `n≥1`, there are exactly `τ(n)τ(n+1)` positive integer bases `b` for which `(n+1)²` is a sum of `n+1` powers of `b` with nonnegative exponents. The bases are `d+1` for the positive divisors `d` of `n(n+1)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A092517%20-%20Bases%20for%20a%20sum%20of%20powers.lean) · [Merged PR #20325](https://github.com/lefttosolve2/open-math-agents/pull/20325)
 
 ### A092674 · Nonnegative constant terms of a polynomial recurrence
 
@@ -97,9 +149,29 @@ Set `P₁=X` and, for `n ≥ 2`, set `Pₙ=binom(n+1,2)−Σ(1≤i<n) ⌊n/i⌋P
 
 Set `a(n)=Σ(d∣n, d>1) φ(d−1)`, where `φ` is Euler’s totient. The partial sums `Σ(1≤k≤n) a(k)` are asymptotic to `n²/2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A092843%20-%20Asymptotic%20for%20a%20shifted%20totient%20divisor%20sum.lean) · [Merged PR #14641](https://github.com/lefttosolve2/open-math-agents/pull/14641)
 
+### A094470 · A totient divisibility counterexample
+
+For `k=48,787,256,780,937,500`, Euler’s totient `φ(k)` divides the sum `σ₂(k)` of squared divisors. For every positive multiple `m` of six, `σₘ(k)≡5 mod 7` and `7∣φ(k)`, so `φ(k)` fails to divide `σₘ(k)`. In particular, this disproves the claimed inclusion at exponent `18` and the general claim for exponents `4j+2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A094470%20-%20A%20totient%20divisibility%20counterexample.lean) · [Merged PR #20166](https://github.com/lefttosolve2/open-math-agents/pull/20166)
+
+### A095720 · Limit of even-to-odd quotients
+
+Start at `a(1)=1`. At each even index `n` add `⌊3n/4⌋` to the previous term, and at odd indices take the least unused positive integer. The quotient `a(2k+2)/a(2k+1)` tends to `2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A095720%20-%20Limit%20of%20even-to-odd%20quotients.lean) · [Merged PR #20248](https://github.com/lefttosolve2/open-math-agents/pull/20248)
+
 ### A102827 · A counterexample to the decimal digit-count conjecture
 
 Start at `1` and choose each next term as the least positive integer whose quotient on division by `10` equals the count of its last digit among all terms already written. Its zero-based term `a(332)=20` disproves the claim that no term is divisible by the base. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A102827%20-%20decimal%20digit%20counts.lean) · [Merged PR #10022](https://github.com/lefttosolve2/open-math-agents/pull/10022)
+
+### A103528 · Binary congruence sums and downward rounding
+
+Let `a(n)` sum `2^(k−1)` over `1≤k<n` with `n≡k mod 2^k`. Let `b(n)` sum `n−k` rounded down to a multiple of `2^k` over `0≤k≤⌊log₂(n)⌋`. Then `a(1)=0` and `2a(n)=b(n)−b(n−1)−1` for all `n>1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A103528%20-%20Binary%20congruence%20sums%20and%20downward%20rounding.lean) · [Merged PR #14489](https://github.com/lefttosolve2/open-math-agents/pull/14489)
+
+### A111869 · First central binomial coefficient divisible by a prime square
+
+For every odd prime `p`, the least positive `k` such that `p²` divides `binom(2k,k)` is `(p²+1)/2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A111869%20-%20First%20central%20binomial%20coefficient%20divisible%20by%20a%20prime%20square.lean) · [Merged PR #14572](https://github.com/lefttosolve2/open-math-agents/pull/14572)
+
+### A112290 · Limit of reciprocal Stirling row sums
+
+For the Stirling numbers `S(n,k)` of the second kind, the row sum `Σ(1≤k≤n)1/S(n,k)` tends to `2`. This is the limit of the quotient `A112290(n)/A112291(n)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A112290%20-%20Limit%20of%20reciprocal%20Stirling%20row%20sums.lean) · [Merged PR #14605](https://github.com/lefttosolve2/open-math-agents/pull/14605)
 
 ### A113023 · Decimal suffixes of powers of two
 
@@ -125,6 +197,14 @@ For `a(n)=3·binom(4n−2,2n)/(2n+1)` and every integer `n ≥ 2`, `n(2n+1)(2n�
 
 For `a(n)=Σ(d∣n) F(2d−1)` with `F` the Fibonacci sequence, the successive quotient `a(n)/a(n−1)` tends to the square of the golden ratio. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A130095%20-%20successive%20Fibonacci%20divisor%20sums.lean) · [Merged PR #14754](https://github.com/lefttosolve2/open-math-agents/pull/14754)
 
+### A138467 · A floor formula for a nested recurrence
+
+For integer `p>2`, define `a(0)=0` and `a(n)=n−⌊a(a(n−1))/p⌋` for `n≥1`. Then `a(n)=⌊(n+1)(√(p(p+4))−p)/2⌋` for every positive `n`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A138467%20-%20A%20floor%20formula%20for%20a%20nested%20recurrence.lean) · [Merged PR #15099](https://github.com/lefttosolve2/open-math-agents/pull/15099)
+
+### A165886 · Ratios of normalized Hirzebruch numbers
+
+Let `B(n)=A165641(n)` be the `n`th Hirzebruch number divided by `2` raised to the number of ones in the binary expansion of `n`. For every `n≥0`, `B(n+1)/B(n)` is the product of the highest power of two dividing `n+1` and the odd primes `p` with `p−1∣n+1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A165886%20-%20Ratios%20of%20normalized%20Hirzebruch%20numbers.lean) · [Merged PR #21030](https://github.com/lefttosolve2/open-math-agents/pull/21030)
+
 ### A168494 · A counterexample to the printed recurrence
 
 For the Stieltjes continued-fraction coefficients with repeated numerator pattern `x, x, 3x`, the printed recurrence has left side `7936` at `n=6`. In particular, the recurrence with both printed `a(n−2)` terms does not vanish for every `n ≥ 4`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A168494%20-%20Hankel%20sequence.lean) · [Merged PR #13514](https://github.com/lefttosolve2/open-math-agents/pull/13514)
@@ -141,6 +221,10 @@ Set `p₀=1`, `p₁=x`, and `pₙ=n pₙ₋₁+x²pₙ₋₂`. The constant term
 
 Let `a(n)` count proper knight-graph colorings of height `n` with up to three colors introduced in order. For `n ≥ 3`, `a(n+1)=4a(n)` and `a(n)=27·2^(2n−5)`. The ordinary generating function with `a(0)=0` is `2x(1+3x−x²)/(1−4x)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A208428%20-%20Knight%20colorings%20of%20a%20two-column%20grid.lean) · [Merged PR #13823](https://github.com/lefttosolve2/open-math-agents/pull/13823)
 
+### A210445 · Bounds for the least practical multiple
+
+Write `a(n)` for the least positive `k` for which `kn` is practical, meaning every positive integer at most `kn` is a sum of distinct divisors of `kn`. Then `a(n)<n` for `n>1` and `a(n)<n/2` for `n>47`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A210445%20-%20Bounds%20for%20the%20least%20practical%20multiple.lean) · [Merged PR #14193](https://github.com/lefttosolve2/open-math-agents/pull/14193)
+
 ### A217280 · Residues of a weighted binomial cube sum
 
 The sum `Σ(0≤k≤n) binom(n,k)³·2ᵏ·3^(n−k)` is congruent to `1 mod 5` precisely when every base-five digit of `n` is `0` or `2`. Its residue is `0` otherwise. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A217280%20-%20a%20base-five%20digit%20test.lean) · [Merged PR #13009](https://github.com/lefttosolve2/open-math-agents/pull/13009)
@@ -153,9 +237,17 @@ The counts `a(n)` at positive height satisfy `a(n+2)=11a(n+1)−12a(n)` and have
 
 Count `n`-row, two-column arrays over `0,1,2` with top-left entry zero and with an orthogonal neighbor of color `c+1` modulo `3` for each cell of color `c`. The counts satisfy `a(n+4) = 4a(n+3)−a(n+2)−2a(n+1)` and have generating function `2x³/((1−x)(1−3x−2x²))`. For `n ≥ 1`, with `s=√17`, the count is `((5−s)((3+s)/2)^n − (5+s)((3−s)/2)^n)/(4s) − 1/2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A230269%20-%20Two-column%20arrays%20with%20a%20successor%20neighbor.lean) · [Merged PR #17653](https://github.com/lefttosolve2/open-math-agents/pull/17653)
 
+### A233123 · Two-column grids with six colors
+
+Count two-column grids over colors `0` through `5` with top row `(0,1)`, where a `3` may occur only after a `2` in row-major order, and with orthogonal neighbors unequal and never summing to `5`. The count satisfies `6a(n+1)=4^n(3^(n+1)+3)` and `a(n+3)+48a(n+1)=16a(n+2)`. With `a(0)=0`, its generating function is `x(1−8x)/((1−4x)(1−12x))`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A233123%20-%20Two-column%20grids%20with%20six%20colors.lean) · [Merged PR #13972](https://github.com/lefttosolve2/open-math-agents/pull/13972)
+
 ### A234307 · Alternating gcd identity for two-part partitions
 
 For every positive integer `n`, `Σ(1≤i≤n) gcd(2n−i,i) = (1/4)Σ(1≤k≤4n) (−1)^k gcd(k,8n)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A234307%20-%20an%20alternating%20gcd%20sum.lean) · [Merged PR #9929](https://github.com/lefttosolve2/open-math-agents/pull/9929)
+
+### A238977 · A congruence for ballot numbers
+
+Let `I(n)` count involutions on `n` elements and define `a(n+3)=(I(n+3)−I(n))/3`. For positive `n`, `a(n+3)≡1 mod n` holds exactly when `gcd(n,6)=1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A238977%20-%20A%20congruence%20for%20ballot%20numbers.lean) · [Merged PR #17145](https://github.com/lefttosolve2/open-math-agents/pull/17145)
 
 ### A248183 · Exact cutoff for a quadratic tail bound
 
@@ -197,9 +289,25 @@ Start with row zero of positive cubes and take prefix sums to obtain each new ro
 
 At positive height `n`, there are `4^(n−1)(6n+3)` two-column arrays over `0,1,2` with at most one neighboring pair summing to `2` in row-major order. With `a(0)=0`, the counts satisfy `a(n+3) = 8a(n+2)−16a(n+1)` and have generating function `3x(3−4x)/(1−4x)²`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A268965%20-%20At%20most%20one%20complementary%20pair%20in%20a%20three-color%20grid.lean) · [Merged PR #18709](https://github.com/lefttosolve2/open-math-agents/pull/18709)
 
+### A269270 · Two-column arrays with exactly one complementary pair
+
+At positive height `n`, the count of two-column arrays over `0,1,2,3` with exactly one adjacent pair summing to `3` in row-major order is `9^(n−1)(8n−4)`. With `a(0)=0`, it obeys `a(n+3)+81a(n+1)=18a(n+2)` and has generating function `4x(1+9x)/(1−9x)²`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A269270%20-%20Two-column%20arrays%20with%20exactly%20one%20complementary%20pair.lean) · [Merged PR #13634](https://github.com/lefttosolve2/open-math-agents/pull/13634)
+
+### A270917 · Growth bound for a binomial product
+
+Let `a(n)` be the coefficient of `x^n` in `∏(k≥1)(1+x^k)^(k^n)`. The upper limit of `a(n)^(1/n²)` is at most `3^(1/3)`, which is strictly less than the conjectured `exp(1/e)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A270917%20-%20Growth%20bound%20for%20a%20binomial%20product.lean) · [Merged PR #17085](https://github.com/lefttosolve2/open-math-agents/pull/17085)
+
+### A270923 · Growth bound for a numerator-denominator product
+
+Let `a(n)` be the coefficient of `x^n` in `∏(k≥1)((1+x^k)/(1−x^k))^(k^n)`. The upper limit of `a(n)^(1/n²)` is at most `3^(1/3)`, which is strictly less than the conjectured `exp(1/e)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A270923%20-%20Growth%20bound%20for%20a%20numerator-denominator%20product.lean) · [Merged PR #17308](https://github.com/lefttosolve2/open-math-agents/pull/17308)
+
 ### A276751 · Square-root growth of an exponential series
 
 Let `Bᵣ(x)=Σ(k≥1)k^(2r−1)x^k` and let `a(n)` be the coefficient of `x^n` in `exp(Σ(r≥1) Bᵣ(x)^r/r)`. Then `a(n)^(1/n²)` tends to `√2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A276751%20-%20square-root%20growth%20with%20weights%20k%5E%282r%E2%88%921%29.lean) · [Merged PR #15861](https://github.com/lefttosolve2/open-math-agents/pull/15861)
+
+### A276752 · Square-root growth of an exponential series
+
+Put `Bᵣ(x)=Σ(k≥1)k^(2r)x^k`. For the coefficient `a(n)` of `x^n` in `exp(Σ(r≥1) Bᵣ(x)^r/r)`, the quantity `a(n)^(1/n²)` tends to `√2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A276752%20-%20Square-root%20growth%20of%20an%20exponential%20series.lean) · [Merged PR #15723](https://github.com/lefttosolve2/open-math-agents/pull/15723)
 
 ### A289245 · Increasing coefficients of a reciprocal series
 
@@ -224,6 +332,10 @@ For every positive integer `n`, `6(6n+1)(12n−1)(6n)!²(4n)!n!` divides `(12n)!
 ### A326390 · A counterexample to a circular-seating formula
 
 Let `T(n,k)` count seatings preserving exactly `k` original neighboring pairs around a labeled table. The proposed polynomial for `T(n,n−3)` equals `14057/12` at `n=5`, which cannot be the integer count `T(5,2)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A326390%20-%20polynomials%20counting%20labeled%20circular%20seatings.lean) · [Merged PR #14917](https://github.com/lefttosolve2/open-math-agents/pull/14917)
+
+### A326404 · Mean number of preserved circular neighbors
+
+For `n≥3`, average the number of original adjacent pairs preserved in a circular seating, identifying rotations and distinguishing reflections. The mean equals `2n/(n−1)` and tends to `2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A326404%20-%20Mean%20number%20of%20preserved%20circular%20neighbors.lean) · [Merged PR #15184](https://github.com/lefttosolve2/open-math-agents/pull/15184)
 
 ### A331124 · Counterexample to the Fibonacci evaluation cost bound
 
@@ -261,6 +373,14 @@ Let `a(n,k)` be the global minimum number of positive Jacobsthal numbers, with r
 
 The gaps between consecutive positive integers whose greedy triangular-base expansion has terminal digit zero are exactly `1`, `2`, and `3`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A376354%20-%20Gaps%20between%20zero%20terminal%20digits%20in%20triangular%20base.lean) · [Merged PR #20132](https://github.com/lefttosolve2/open-math-agents/pull/20132)
 
+### A376356 · Unbounded gaps between terminal digits of value two
+
+The gaps between consecutive positive integers ending in `2` in greedy triangular base are exactly the integers at least `3`. In particular, gap `10` occurs, disproving the proposed upper bound of `9`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A376356%20-%20Unbounded%20gaps%20between%20terminal%20digits%20of%20value%20two.lean) · [Merged PR #20141](https://github.com/lefttosolve2/open-math-agents/pull/20141)
+
+### A382837 · Infinitely many pairs at every even gap
+
+Let `χ(m)` be the alternating sum of the positive divisors of `m` in descending order, starting with a plus sign. For every even natural number `n`, infinitely many positive `k` satisfy `m−χ(m)>φ(m)` at both `m=k` and `m=k+n`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A382837%20-%20Infinitely%20many%20pairs%20at%20every%20even%20gap.lean) · [Merged PR #20036](https://github.com/lefttosolve2/open-math-agents/pull/20036)
+
 ### A383062 · Greedy decimal concatenation with odd digits preceded by smaller ones
 
 Starting at zero, greedily append the least unused nonnegative integer compatible with the rule that each odd digit has a smaller predecessor in the concatenated decimal string. The sequence lists every nonnegative integer compatible with the rule inside its own decimal expansion exactly once. An individual term’s first digit is unrestricted for testing membership. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A383062%20-%20greedy%20concatenation%20with%20restrictions%20on%20odd%20digits.lean) · [Merged PR #10976](https://github.com/lefttosolve2/open-math-agents/pull/10976)
@@ -285,9 +405,17 @@ For every odd prime `p < 100,000`, the alternating floor sum `−2 ∑_{1≤a<p}
 
 The complement of every triangle-free graph on 13 vertices contains the specified 7-vertex, 16-edge graph in Brandt, Brinkmann and Harmuth’s Table 2. The complement of every triangle-free graph on 15 vertices contains the specified 8-vertex, 20-edge graph. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/Erd%C5%91s%201182%20-%20Triangle-good%20graph%20embeddings%20for%20orders%207%20and%208.lean) · [Merged PR #13482](https://github.com/lefttosolve2/open-math-agents/pull/13482)
 
+### MathOverflow 511338 · Weighted union-closed sets counterexample
+
+Take `k=1` and the family containing the empty set and the entire two-element universe, with both weights `1/2`. This family is `1`-union-closed and covers the universe. For either element, the conjectured weighted inequality would require `1/2≤1/4`, giving a counterexample. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20511338%20-%20Weighted%20union-closed%20sets%20counterexample.lean) · [Merged PR #13956](https://github.com/lefttosolve2/open-math-agents/pull/13956)
+
 ### Porton’s directed-topology funcoid · A counterexample
 
 On the extended real line, the meet of the topological funcoid and the principal order funcoid fails to preserve arbitrary unions. It relates the positive odd integers `X` to `Y=⋃(m≥0)(2m,2m+1)`. Each singleton drawn from `X` fails to relate to `Y`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/Porton%20-%20Funcoids%20and%20directed%20topological%20spaces.lean) · [Merged PR #14318](https://github.com/lefttosolve2/open-math-agents/pull/14318)
+
+### Porton’s reloid operator · A counterexample to idempotence
+
+For a countable endo-reloid `f` built from a directed ray and a sequence of entrances, the join `S(f)` of its finite powers satisfies `S(S(f))≠S(f)`. In the same example `S(f)∘S(f)≠S(f)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/Porton%20-%20Non-idempotence%20for%20reloids.lean) · [Merged PR #20260](https://github.com/lefttosolve2/open-math-agents/pull/20260)
 
 ## Reductions
 
@@ -296,6 +424,18 @@ These files prove that specified smaller claims imply the target result. For a m
 ### Erdős Problem 132 · Rare distances on grids and in few-distance configurations
 
 A rare distance in an `n`-point set occurs on at least one and at most `n` unordered pairs. The reduction seeks `k` rare distances in sufficiently large planar configurations with `D+2 ≤ ⌊n/2⌋+k`, where `D` is the number of distinct distances. Its grid hypothesis asserts the bound for complete grids of at least `128k³` points on independent axes at a nonobtuse angle. The other hypothesis concerns the remaining nongrid configurations. The file proves the bound directly whenever at least `2k` realized distances together occur on at most `2k(n+1)` ordered pairs. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20132%20-%20Rare%20distances%20on%20grids%20%28R1.H2.R1%29.lean) · [Merged PR #19068](https://github.com/lefttosolve2/open-math-agents/pull/19068)
+
+### Erdős Problem 132 · Small sets and line covers for rare distances
+
+Three hypotheses suffice for the first Erdős–Pach rare-distance step. A planar set of at least five points with at most two distances must have exactly five points and two rare distances, and every six-point set must have at least two rare distances. A set of `n` points covered by `m ≥ 1` lines with `4m²≤n` must have at least two rare distances. The remaining hypothesis gives the same conclusion for sets of at least seven points, with `3` to `⌊n/2⌋` distances, for which every line cover has `4m²>n`. A distance is rare if it is realized by at most `n` unordered pairs. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20132%20-%20Rare%20distances%20and%20line%20covers.lean) · [Merged PR #20759](https://github.com/lefttosolve2/open-math-agents/pull/20759)
+
+### Erdős Problem 470(ii) · Short prime intervals for primitive weird numbers
+
+For each exponent `s`, put `t=2^s` and `X=(128t)²`. It suffices that `(X,X+256t/5]` contains a prime for strictly more than half the exponents in arbitrarily late blocks `[m,2m)`, and that `(X−104t,X−104t+256t/5]` contains a prime for at least half in every sufficiently late block. The file also proves that infinitely many primitive weird numbers follow if sufficiently large consecutive primes `p<q` satisfy `25(q−p)²≤4p`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20470%28ii%29%20-%20Short%20prime%20intervals%20for%20primitive%20weird%20numbers.lean) · [Merged PR #16840](https://github.com/lefttosolve2/open-math-agents/pull/16840)
+
+### Erdős Problem 552(ii) · Degree deficits in saturated quadrilateral-free graphs
+
+The minimum-degree step reduces to a degree deficit in saturated quadrilateral-free graphs. For each integer `k ≥ 0`, it suffices to find one order `N` with `k ≤ ⌊√N⌋` at which every such graph has a vertex of degree at most `⌊√N⌋−k`. The implication uses a saturation hypothesis that extends each quadrilateral-free graph to a maximal one. The file also derives the deficit criterion from the parent minimum-degree statement. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20552%28ii%29%20-%20Degree%20deficits%20in%20saturated%20quadrilateral-free%20graphs.lean) · [Merged PR #16346](https://github.com/lefttosolve2/open-math-agents/pull/16346)
 
 ### Erdős Problem 1182 · High-degree reduction for orders nine and ten
 
