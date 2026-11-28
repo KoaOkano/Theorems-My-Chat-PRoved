@@ -73,6 +73,10 @@ Let `a(n)` be the nearest integer to `n/√2` and `T(m)=Σ(j>m)1/j³`. For `n≥
 
 The row sums `a` satisfy `2(t+4)a(t+3) − 5(t+4)a(t+2) − 8(t+1)a(t+1) + 20(t+1)a(t) = 0` for every integer `t ≥ 0`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A054341%20-%20Catalan%20convolution%20row%20sums.lean) · [Merged PR #10391](https://github.com/lefttosolve2/open-math-agents/pull/10391)
 
+### A057030 · Two pointwise limits of successive block reversals
+
+Start from `1,2,3,…` and at stage `m=2,3,…` reverse successive blocks of length `m` after an initial fixed prefix. The fixed prefix has length `m−1` for A057030 and `m` for A007062. The stabilized values satisfy `A057030(n)=A007062(n+1)−1` for every `n≥1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A057030%20-%20Two%20pointwise%20limits%20of%20successive%20block%20reversals.lean) · [Merged PR #36039](https://github.com/lefttosolve2/open-math-agents/pull/36039)
+
 ### A060014 · Periodicity of permutation-order sums
 
 For every positive integer `m`, the sum of the orders of the permutations of `n` letters is eventually periodic modulo `m` as `n` varies. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A060014%20-%20Periodicity%20of%20permutation-order%20sums.lean) · [Merged PR #14114](https://github.com/lefttosolve2/open-math-agents/pull/14114)
@@ -277,6 +281,10 @@ For `n≥1`, there are `a(n)=n³+3n²−n−1` words of length three over `0,…
 
 The sum `Σ(0≤k≤n) binom(n,k)³·2ᵏ·3^(n−k)` is congruent to `1 mod 5` precisely when every base-five digit of `n` is `0` or `2`. Its residue is `0` otherwise. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A217280%20-%20a%20base-five%20digit%20test.lean) · [Merged PR #13009](https://github.com/lefttosolve2/open-math-agents/pull/13009)
 
+### A219520 · Incompatible formulas for minima of sorted binary arrays
+
+For the counts of neighborhood-minimum arrays obtained from lexicographically sorted three-row binary grids, Barker’s generating function gives coefficient `−4` at degree `8` after multiplication by `(1−x)^5`. His proposed recurrence forces this coefficient to be zero. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A219520%20-%20Incompatible%20formulas%20for%20minima%20of%20sorted%20binary%20arrays.lean) · [Merged PR #38911](https://github.com/lefttosolve2/open-math-agents/pull/38911)
+
 ### A222058 · A harmonic-geometric series identity
 
 For every `n≥0`, the series `Σ(k≥0) k^n(Hₖ−log 2)/2^(k+1)` converges to `Σ(j=0 to n) S(n,j)c(j+1,2)`. Here `Hₖ` is the `k`th harmonic number, `S` denotes Stirling numbers of the second kind, and `c` denotes unsigned Stirling numbers of the first kind. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A222058%20-%20A%20harmonic-geometric%20series%20identity.lean) · [Merged PR #33553](https://github.com/lefttosolve2/open-math-agents/pull/33553)
@@ -285,9 +293,17 @@ For every `n≥0`, the series `Σ(k≥0) k^n(Hₖ−log 2)/2^(k+1)` converges to
 
 The counts `a(n)` at positive height satisfy `a(n+2)=11a(n+1)−12a(n)` and have generating function `36x(1−2x)/(1−11x+12x²)`. With `s=√73`, the closed form is `a(n)=3[(s−1)((11−s)/2)^n+(s+1)((11+s)/2)^n]/s` for `n ≥ 1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A223299%20-%20two-column%20triangular%20graph%20colorings.lean) · [Merged PR #10751](https://github.com/lefttosolve2/open-math-agents/pull/10751)
 
+### A229013 · Distinct triples of medians from length-five words
+
+Let `a(n)` count the distinct triples of successive length-three medians produced by length-five words over `0,…,n` with unequal neighbors. For `n≥1`, `a(n)=n³+3n²−3n+1`. Its generating function is `x(2−x)(1+4x+x²)/(1−x)^4`, and `a(n)=4a(n−1)−6a(n−2)+4a(n−3)−a(n−4)` for `n>4`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A229013%20-%20Distinct%20triples%20of%20medians%20from%20length-five%20words.lean) · [Merged PR #36970](https://github.com/lefttosolve2/open-math-agents/pull/36970)
+
 ### A230269 · Two-column ternary arrays with a successor neighbor
 
 Count `n`-row, two-column arrays over `0,1,2` with top-left entry zero and with an orthogonal neighbor of color `c+1` modulo `3` for each cell of color `c`. The counts satisfy `a(n+4) = 4a(n+3)−a(n+2)−2a(n+1)` and have generating function `2x³/((1−x)(1−3x−2x²))`. For `n ≥ 1`, with `s=√17`, the count is `((5−s)((3+s)/2)^n − (5+s)((3−s)/2)^n)/(4s) − 1/2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A230269%20-%20Two-column%20arrays%20with%20a%20successor%20neighbor.lean) · [Merged PR #17653](https://github.com/lefttosolve2/open-math-agents/pull/17653)
+
+### A232896 · Positions of odd numbers in Kimberling’s tree
+
+Read the tree with roots `1,2` in breadth-first order, using children `x+2,2x` in that order, and retain only first occurrences. The `n`th odd number appears at position `n−1+F(n+1)` for `n≥1`, where `F` is the Fibonacci sequence. The positions start `1,3,5,8` and satisfy `a(n)=3a(n−1)−2a(n−2)−a(n−3)+a(n−4)` for `n≥5`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A232896%20-%20Positions%20of%20odd%20numbers%20in%20Kimberling%E2%80%99s%20tree.lean) · [Merged PR #39106](https://github.com/lefttosolve2/open-math-agents/pull/39106)
 
 ### A233123 · Two-column grids with six colors
 
@@ -296,6 +312,10 @@ Count two-column grids over colors `0` through `5` with top row `(0,1)`, where a
 ### A234307 · Alternating gcd identity for two-part partitions
 
 For every positive integer `n`, `Σ(1≤i≤n) gcd(2n−i,i) = (1/4)Σ(1≤k≤4n) (−1)^k gcd(k,8n)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A234307%20-%20an%20alternating%20gcd%20sum.lean) · [Merged PR #9929](https://github.com/lefttosolve2/open-math-agents/pull/9929)
+
+### A237666 · Partitions with two consecutive part sizes
+
+For every `n≥1`, the number of partitions of `n` having two consecutive part sizes equals the total number of partitions minus the number in which every part size smaller than the largest has multiplicity at least `2`. Equivalently, `A237666(n)=A000041(n)−A116931(n)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A237666%20-%20Partitions%20with%20two%20consecutive%20part%20sizes.lean) · [Merged PR #38132](https://github.com/lefttosolve2/open-math-agents/pull/38132)
 
 ### A238977 · A congruence for ballot numbers
 
@@ -361,6 +381,10 @@ Let `Bᵣ(x)=Σ(k≥1)k^(2r−1)x^k` and let `a(n)` be the coefficient of `x^n` 
 
 Put `Bᵣ(x)=Σ(k≥1)k^(2r)x^k`. For the coefficient `a(n)` of `x^n` in `exp(Σ(r≥1) Bᵣ(x)^r/r)`, the quantity `a(n)^(1/n²)` tends to `√2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A276752%20-%20Square-root%20growth%20of%20an%20exponential%20series.lean) · [Merged PR #15723](https://github.com/lefttosolve2/open-math-agents/pull/15723)
 
+### A277548 · Rank and the rightmost nonzero digit in base five
+
+List the positive integers whose rightmost nonzero base-five digit is `4`. The `n`th entry equals `4n` exactly when the base-five expansion of `n` uses only `0` and `1`, for every `n≥1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A277548%20-%20Rank%20and%20the%20rightmost%20nonzero%20digit%20in%20base%20five.lean) · [Merged PR #38150](https://github.com/lefttosolve2/open-math-agents/pull/38150)
+
 ### A289245 · Increasing coefficients of a reciprocal series
 
 The coefficients of the reciprocal of the alternating power series with weights `⌊(n+1)(3+√5)/2⌋−1`, starting at `n=0`, are strictly increasing. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A289245%20-%20Increasing%20coefficients%20of%20a%20reciprocal%20series.lean) · [Merged PR #17608](https://github.com/lefttosolve2/open-math-agents/pull/17608)
@@ -381,6 +405,14 @@ For each ordered composition of `n` into `r` positive parts, take the product of
 
 For every positive integer `n`, `6(6n+1)(12n−1)(6n)!²(4n)!n!` divides `(12n)!(3n)!(2n)!`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A295432%20-%20factorial%20divisibility.lean) · [Merged PR #10178](https://github.com/lefttosolve2/open-math-agents/pull/10178)
 
+### A299017 · Incompatible formulas for triangular diagonal-packing counts
+
+For the increasing list of triangular numbers attained as maximum counts of nonintersecting grid diagonals, the proposed polynomial `6−7n+2n²` and the proposed recurrence `a(n)=3a(n−1)−3a(n−2)+a(n−3)` cannot both hold from `n=4`. At `n=5` and `6` they force `a(2)=0`, contradicting strict increase from `a(0)=0`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A299017%20-%20Incompatible%20formulas%20for%20triangular%20diagonal-packing%20counts.lean) · [Merged PR #38634](https://github.com/lefttosolve2/open-math-agents/pull/38634)
+
+### A322600 · Incompatible formulas for rank-three lattices with five coatoms
+
+For the counts of unlabelled rank-three lattices with `n` atoms and five coatoms, Barker’s generating function and recurrence are incompatible. At degree `16`, multiplying the proposed series by its denominator gives coefficient `7`, while the recurrence would make that coefficient zero. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A322600%20-%20Incompatible%20formulas%20for%20rank-three%20lattices%20with%20five%20coatoms.lean) · [Merged PR #38647](https://github.com/lefttosolve2/open-math-agents/pull/38647)
+
 ### A326390 · A counterexample to a circular-seating formula
 
 Let `T(n,k)` count seatings preserving exactly `k` original neighboring pairs around a labeled table. The proposed polynomial for `T(n,n−3)` equals `14057/12` at `n=5`, which cannot be the integer count `T(5,2)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A326390%20-%20polynomials%20counting%20labeled%20circular%20seatings.lean) · [Merged PR #14917](https://github.com/lefttosolve2/open-math-agents/pull/14917)
@@ -388,6 +420,10 @@ Let `T(n,k)` count seatings preserving exactly `k` original neighboring pairs ar
 ### A326404 · Mean number of preserved circular neighbors
 
 For `n≥3`, average the number of original adjacent pairs preserved in a circular seating, identifying rotations and distinguishing reflections. The mean equals `2n/(n−1)` and tends to `2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A326404%20-%20Mean%20number%20of%20preserved%20circular%20neighbors.lean) · [Merged PR #15184](https://github.com/lefttosolve2/open-math-agents/pull/15184)
+
+### A328279 · Incompatible formulas for decimal digit-sum cycle minima
+
+Iterate the absolute difference between a number and the concatenation of its adjacent decimal digit sums. For the ordered least positive members of the resulting cycles, Barker’s proposed generating function and recurrence are incompatible. After multiplication by `(1−x)(1+x^4)(1−10x^4)`, the coefficient at degree `18` is `−460` in the generating function's numerator and zero under the recurrence. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A328279%20-%20Incompatible%20formulas%20for%20decimal%20digit-sum%20cycle%20minima.lean) · [Merged PR #39263](https://github.com/lefttosolve2/open-math-agents/pull/39263)
 
 ### A331124 · Counterexample to the Fibonacci evaluation cost bound
 
@@ -476,6 +512,10 @@ For every odd prime `p < 100,000`, the alternating floor sum `−2 ∑_{1≤a<p}
 ### Erdős Problem 1182 · Complement embeddings for orders seven and eight
 
 The complement of every triangle-free graph on 13 vertices contains the specified 7-vertex, 16-edge graph in Brandt, Brinkmann and Harmuth’s Table 2. The complement of every triangle-free graph on 15 vertices contains the specified 8-vertex, 20-edge graph. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/Erd%C5%91s%201182%20-%20Triangle-good%20graph%20embeddings%20for%20orders%207%20and%208.lean) · [Merged PR #13482](https://github.com/lefttosolve2/open-math-agents/pull/13482)
+
+### MathOverflow 320470 · Divisibility of a Legendre-symbol determinant
+
+For every odd prime `p` and integers `c,d` with Legendre symbol `χₚ(d)=−1`, the determinant of the matrix with entries `χₚ(i²+cij+dj²)` for `0≤i,j<p` is divisible by `(p−1)²`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20320470%20-%20Divisibility%20of%20a%20Legendre-symbol%20determinant.lean) · [Merged PR #36233](https://github.com/lefttosolve2/open-math-agents/pull/36233)
 
 ### MathOverflow 511338 · Weighted union-closed sets counterexample
 
