@@ -77,6 +77,10 @@ The row sums `a` satisfy `2(t+4)a(t+3) − 5(t+4)a(t+2) − 8(t+1)a(t+1) + 20(t+
 
 Start from `1,2,3,…` and at stage `m=2,3,…` reverse successive blocks of length `m` after an initial fixed prefix. The fixed prefix has length `m−1` for A057030 and `m` for A007062. The stabilized values satisfy `A057030(n)=A007062(n+1)−1` for every `n≥1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A057030%20-%20Two%20pointwise%20limits%20of%20successive%20block%20reversals.lean) · [Merged PR #36039](https://github.com/lefttosolve2/open-math-agents/pull/36039)
 
+### A059099 · An incomplete-gamma moment formula
+
+Let `a(n)` be the `n`th derivative at zero of `exp(exp(x)−1)/(2−exp(x))`. For every `n≥1`, the series `Σ(k≥0)k^n Γ(k+1,2)/(2^(k+1)k!)` converges, and `a(n)` equals `e` times that sum. Here `Γ` is the upper incomplete gamma function. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A059099%20-%20An%20incomplete-gamma%20moment%20formula.lean) · [Merged PR #39908](https://github.com/lefttosolve2/open-math-agents/pull/39908)
+
 ### A060014 · Periodicity of permutation-order sums
 
 For every positive integer `m`, the sum of the orders of the permutations of `n` letters is eventually periodic modulo `m` as `n` varies. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A060014%20-%20Periodicity%20of%20permutation-order%20sums.lean) · [Merged PR #14114](https://github.com/lefttosolve2/open-math-agents/pull/14114)
@@ -241,9 +245,21 @@ A packing of `24` interior-disjoint regular pentagons with at most `90` distinct
 
 Let `a(n)` be the reduced denominator of `1/16−1/(4n+4)²`. For `n≥18`, `a(n)=Σ(j=1 to 9)cⱼa(n−2j)` with coefficients `(3,−6,10,−12,12,−10,6,−3,1)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A147792%20-%20An%20order-18%20recurrence%20for%20a%20denominator%20sequence.lean) · [Merged PR #33737](https://github.com/lefttosolve2/open-math-agents/pull/33737)
 
+### A156100 · Fourth-root growth of an exponential generating expression
+
+Let `a(n)` be the coefficient of `x^n` in `exp(Σ(r≥1)x^r(1+2^r x)^r/r)`. Then `a(n)^(1/n²)` tends to `2^(1/4)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A156100%20-%20Fourth-root%20growth%20of%20an%20exponential%20generating%20expression.lean) · [Merged PR #17455](https://github.com/lefttosolve2/open-math-agents/pull/17455)
+
+### A159596 · Fourth-root growth from iterated Euler derivatives
+
+Put `B(x)=x/(1−x)²` and `D=x·d/dx`. For the coefficients `a(n)` of `exp(Σ(r≥1)(D^rB(x))^r/r)`, the quantity `a(n)^(1/n²)` tends to `2^(1/4)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A159596%20-%20Fourth-root%20growth%20from%20iterated%20Euler%20derivatives.lean) · [Merged PR #17568](https://github.com/lefttosolve2/open-math-agents/pull/17568)
+
 ### A159881 · Absolute row sums of a signed Stirling-type triangle
 
 For the triangle with `T(n,0)=n+1`, zero entries outside its rows, and `T(n,k)=kT(n−1,k)−T(n−1,k−1)` for `1≤k≤n`, the row sum `Σ(0≤k≤n)|T(n,k)|` equals `Σ(0≤m≤n)(n+1−m)Bₘ`, where `Bₘ` is the `m`th Bell number. This gives A029761. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A159881%20-%20Absolute%20row%20sums%20of%20a%20signed%20Stirling-type%20triangle.lean) · [Merged PR #34367](https://github.com/lefttosolve2/open-math-agents/pull/34367)
+
+### A160389 · A heptagon limit for a quotient of two sequences
+
+The quotient `A060557(n)/A052975(n)` tends to `2cos(π/7)`. The two sequences have generating functions `(1−x)²/(1−5x+6x²−x³)` and `(1−2x)(1−x)/(1−5x+6x²−x³)`, respectively. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A160389%20-%20A%20heptagon%20limit%20for%20a%20quotient%20of%20two%20sequences.lean) · [Merged PR #18455](https://github.com/lefttosolve2/open-math-agents/pull/18455)
 
 ### A165886 · Ratios of normalized Hirzebruch numbers
 
@@ -265,6 +281,10 @@ Let `a(n)=3^(n−1)+binom(2n,n)/2` for `n ≥ 1`. For every `n ≥ 3`, `n(n−3)
 
 Set `p₀=1`, `p₁=x`, and `pₙ=n pₙ₋₁+x²pₙ₋₂`. The constant term `a(n)` of the remainder of `pₙ` modulo `x²−x−1` satisfies `a(n)+2(1−n)a(n−1)+(n²−3n−1)a(n−2)+3(n−2)a(n−3)+a(n−4)=0` for every `n ≥ 4`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A192924%20-%20a%20polynomial%20recurrence.lean) · [Merged PR #10852](https://github.com/lefttosolve2/open-math-agents/pull/10852)
 
+### A195068 · Sixth-root growth of a recursive generating function
+
+Let `a(n)` be the coefficients of `A(x)=Σ(r≥0)x^r A(rx)^r`, with constant coefficient `1`. Then `a(n)^(1/n²)` tends to `3^(1/6)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A195068%20-%20Sixth-root%20growth%20of%20a%20recursive%20generating%20function.lean) · [Merged PR #16104](https://github.com/lefttosolve2/open-math-agents/pull/16104)
+
 ### A208428 · Three-color knight graphs on two-column arrays
 
 Let `a(n)` count proper knight-graph colorings of height `n` with up to three colors introduced in order. For `n ≥ 3`, `a(n+1)=4a(n)` and `a(n)=27·2^(2n−5)`. The ordinary generating function with `a(0)=0` is `2x(1+3x−x²)/(1−4x)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A208428%20-%20Knight%20colorings%20of%20a%20two-column%20grid.lean) · [Merged PR #13823](https://github.com/lefttosolve2/open-math-agents/pull/13823)
@@ -281,9 +301,17 @@ For `n≥1`, there are `a(n)=n³+3n²−n−1` words of length three over `0,…
 
 The sum `Σ(0≤k≤n) binom(n,k)³·2ᵏ·3^(n−k)` is congruent to `1 mod 5` precisely when every base-five digit of `n` is `0` or `2`. Its residue is `0` otherwise. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A217280%20-%20a%20base-five%20digit%20test.lean) · [Merged PR #13009](https://github.com/lefttosolve2/open-math-agents/pull/13009)
 
+### A218459 · A least-coefficient counterexample for x² plus dy²
+
+For the prime `102047063`, the least positive `d` for which `102047063=x²+dy²` has an integer solution is `779`, with `x=7278` and `y=251`. The least prime factor of `779=19·41` is `19≡3 mod 4`, disproving the claimed residue of the least prime factor. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A218459%20-%20A%20least-coefficient%20counterexample%20for%20x%C2%B2%20plus%20dy%C2%B2.lean) · [Merged PR #14194](https://github.com/lefttosolve2/open-math-agents/pull/14194)
+
 ### A219520 · Incompatible formulas for minima of sorted binary arrays
 
 For the counts of neighborhood-minimum arrays obtained from lexicographically sorted three-row binary grids, Barker’s generating function gives coefficient `−4` at degree `8` after multiplication by `(1−x)^5`. His proposed recurrence forces this coefficient to be zero. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A219520%20-%20Incompatible%20formulas%20for%20minima%20of%20sorted%20binary%20arrays.lean) · [Merged PR #38911](https://github.com/lefttosolve2/open-math-agents/pull/38911)
+
+### A219687 · Incompatible formulas for neighborhood minima of sorted ternary arrays
+
+For the counts of distinct neighborhood-minimum outputs from sorted three-row ternary arrays, Barker’s generating function and recurrence are incompatible. Multiplying the proposed series by `(1−x)^10` gives coefficient `−1` at degree `16`. The proposed recurrence forces that coefficient to be zero. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A219687%20-%20Incompatible%20formulas%20for%20neighborhood%20minima%20of%20sorted%20ternary%20arrays.lean) · [Merged PR #39381](https://github.com/lefttosolve2/open-math-agents/pull/39381)
 
 ### A222058 · A harmonic-geometric series identity
 
@@ -340,6 +368,10 @@ Write `h(k)=⌊cot(π/(2k))⌋` for positive `k`. The nth positive index `k` wit
 ### A248521 · Indices of unit increases in the cotangent floor
 
 Write `h(k)=⌊cot(π/(2k))⌋` for positive `k`. The nth positive index `k` with `h(k+1)=h(k)+1` is asymptotic to `πn/2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A248521%20-%20indices%20of%20unit%20cotangent%20floor%20increases.lean) · [Merged PR #13112](https://github.com/lefttosolve2/open-math-agents/pull/13112)
+
+### A252782 · A growth bound for the Euler transform of nth powers
+
+Let `a(n)` be the coefficient of `x^n` in `∏(k≥1)(1−x^k)^(−k^n)`. The upper limit of `a(n)^(1/n²)` is at most `3^(1/3)`, strictly below the conjectured `exp(1/e)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A252782%20-%20A%20growth%20bound%20for%20the%20Euler%20transform%20of%20nth%20powers.lean) · [Merged PR #17237](https://github.com/lefttosolve2/open-math-agents/pull/17237)
 
 ### A257838 · Recurrence for the diagonal of repeated Fibonacci sums
 
@@ -517,6 +549,18 @@ The complement of every triangle-free graph on 13 vertices contains the specifie
 
 For every odd prime `p` and integers `c,d` with Legendre symbol `χₚ(d)=−1`, the determinant of the matrix with entries `χₚ(i²+cij+dj²)` for `0≤i,j<p` is divisible by `(p−1)²`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20320470%20-%20Divisibility%20of%20a%20Legendre-symbol%20determinant.lean) · [Merged PR #36233](https://github.com/lefttosolve2/open-math-agents/pull/36233)
 
+### MathOverflow 356488 · Positivity and unboundedness of signed remainder sums
+
+Set `r(b)=Σ(1≤k≤⌊(b−1)/2⌋)(b mod k)` and `z(m)=Σ(1≤b≤m)(−1)^r(b)`. Then `z(m)>0` for each `m>0`, and the values of `z` are unbounded above. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20356488%20-%20Positivity%20and%20unboundedness%20of%20signed%20remainder%20sums.lean) · [Merged PR #41290](https://github.com/lefttosolve2/open-math-agents/pull/41290)
+
+### MathOverflow 442949 · Unimodal segment lengths at maximum endpoint distance
+
+For a chain with positive distinct segment lengths and positive distinct counterclockwise turns totaling at most `π/2`, every ordering that maximizes endpoint distance has unimodal segment lengths. With at least three segments, a strictly decreasing order of lengths never maximizes the distance. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20442949%20-%20Unimodal%20segment%20lengths%20at%20maximum%20endpoint%20distance.lean) · [Merged PR #40582](https://github.com/lefttosolve2/open-math-agents/pull/40582)
+
+### MathOverflow 496220 · Ordered-partition polynomials and a triangular array
+
+Let `O(n)` sum `x^i` over ordered set partitions of `n` labels, where `i` counts inversions between different blocks. For the array with diagonal `1` and `R(n+1,k)=x^k(2Σ(j=0 to n)R(n,j)−1−Σ(j<k)R(n,j))` for `0≤k≤n`, the identity `R(n+1,0)+1=4O(n)` holds for every `n≥1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20496220%20-%20Ordered-partition%20polynomials%20and%20a%20triangular%20array.lean) · [Merged PR #39764](https://github.com/lefttosolve2/open-math-agents/pull/39764)
+
 ### MathOverflow 511338 · Weighted union-closed sets counterexample
 
 Take `k=1` and the family containing the empty set and the entire two-element universe, with both weights `1/2`. This family is `1`-union-closed and covers the universe. For either element, the conjectured weighted inequality would require `1/2≤1/4`, giving a counterexample. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20511338%20-%20Weighted%20union-closed%20sets%20counterexample.lean) · [Merged PR #13956](https://github.com/lefttosolve2/open-math-agents/pull/13956)
@@ -549,6 +593,14 @@ For each exponent `s`, put `t=2^s` and `X=(128t)²`. It suffices that `(X,X+256t
 
 The minimum-degree step reduces to a degree deficit in saturated quadrilateral-free graphs. For each integer `k ≥ 0`, it suffices to find one order `N` with `k ≤ ⌊√N⌋` at which every such graph has a vertex of degree at most `⌊√N⌋−k`. The implication uses a saturation hypothesis that extends each quadrilateral-free graph to a maximal one. The file also derives the deficit criterion from the parent minimum-degree statement. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20552%28ii%29%20-%20Degree%20deficits%20in%20saturated%20quadrilateral-free%20graphs.lean) · [Merged PR #16346](https://github.com/lefttosolve2/open-math-agents/pull/16346)
 
+### Erdős Problem 647 · Coprime divisor bounds and a search reduction
+
+Let `τ` count divisors and `M=780296143507862696557498656000`. Lean proves `τ(m)^6 B≤τ(B)^6m` when `M=AB`, `gcd(A,B)=1`, and `gcd(A,m)=1`. With this bound, the parent hypothesis H3 is equivalent to a restricted search for positive `t`. The numbers `(720720/k)t−1` must be prime for `k` in `{1,2,3,4,5,6,8,9,10,12,16,18,20,24}`. For other shifts `1≤k≤720720t`, the inequality `τ(720720t−k)≤k+2` only needs checking when the original eighth-power cutoff and the restricted sixth-power bounds from coprime factors all hold. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20647%20-%20Coprime%20divisor%20bounds%20and%20search%20reduction.lean) · [Merged PR #17277](https://github.com/lefttosolve2/open-math-agents/pull/17277)
+
+### Erdős Problem 1052 · Bounds on branching prime shifts
+
+Fix an odd powerful integer `c`, write `b=2^a c`, and let `U=∏(p∣b)(1+p^vₚ(b))`. Consider `a≥5` and sets `S` of at least four primes in `[3,U]` avoiding the prime divisors of `b` and satisfying `U∏(p∈S)(1+p)=2b∏(p∈S)p`. Bounding the total excess over one of the numbers of `S`-prime divisors of `p+1` for `p∈S` reduces to two uniform bounds. Count smaller prime divisors `r∈S` of a branching `p+1` that also has an `S`-prime divisor larger than `r`. It suffices to bound those with `r+1` a power of two, and those whose `r+1` has an odd prime factor with every odd prime factor in `S` above a fixed cutoff. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%201052%20-%20Bounds%20on%20branching%20prime%20shifts.lean) · [Merged PR #42311](https://github.com/lefttosolve2/open-math-agents/pull/42311)
+
 ### Erdős Problem 1182 · High-degree reduction for orders nine and ten
 
 The specified 9-vertex pattern embeds in the complement of every triangle-free graph on 17 vertices with maximum degree at least `8`. The specified 10-vertex pattern embeds in the complement of every triangle-free graph on 19 vertices with maximum degree at least `9`. The reduction leaves the corresponding cases of maximum degree at most `7` and `8`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%201182%20-%20High-degree%20graph%20embeddings%20for%20orders%209%20and%2010.lean) · [Merged PR #13543](https://github.com/lefttosolve2/open-math-agents/pull/13543)
@@ -572,6 +624,10 @@ Lean checks an avoiding coloring on 217 positions. The reduction shows that `W(3
 ### Van der Waerden W(3,16)
 
 Lean checks an avoiding coloring on 237 positions. The reduction shows that `W(3,16)=238` follows from the odd and even symmetric spectra, with avoiding lengths through 231 and 236 respectively, and an upper-bound check on 238 positions subject to the reflection constraints in windows of lengths 233 and 238. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Van%20der%20Waerden%20W%283%2C16%29%20-%20Reflection%20reduction.lean) · [Merged PR #13092](https://github.com/lefttosolve2/open-math-agents/pull/13092)
+
+### Van der Waerden W(3,17) · Reflection reduction
+
+Lean checks a `278`-site coloring that avoids a 3-term progression in one color and a 17-term progression in the other. To prove `W(3,17)=279`, the reduction assumes that the maximum avoiding palindrome lengths are `255` for odd lengths and `278` for even lengths, and that the reflected crossing progressions in every `129`- and `140`-site window imply the upper bound for unrestricted colorings of length `279`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Van%20der%20Waerden%20W%283%2C17%29%20-%20Reflection%20reduction.lean) · [Merged PR #13862](https://github.com/lefttosolve2/open-math-agents/pull/13862)
 
 <!-- END MERGED RESULT INDEX -->
 
