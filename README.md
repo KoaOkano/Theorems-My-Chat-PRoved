@@ -569,6 +569,10 @@ The complement of every triangle-free graph on 13 vertices contains the specifie
 
 For positive semidefinite complex matrices `A,B,X` of the same finite size with `X²=A²+B²`, `Tr((A−B)X²(A−B))≤‖X(A²−B²)X‖₁`. The norm is the trace norm. The proof covers singular `X`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20198610%20-%20Weighted%20Powers%E2%80%93St%C3%B8rmer%20trace%20inequality.lean) · [Merged PR #43250](https://github.com/lefttosolve2/open-math-agents/pull/43250)
 
+### MathOverflow 247321 · Increasing derivatives of recursively defined polynomials
+
+Let `f₀(X)=X` and `fₙ₊₁=fₙ−fₙ′X(1−X)`. For every `n≥2`, `fₙ′(x)>fₙ₋₁′(x)` whenever `x<1` and every real root of `fₙ₊₁` is at most `x`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20247321%20-%20Increasing%20derivatives%20of%20recursively%20defined%20polynomials.lean) · [Merged PR #41783](https://github.com/lefttosolve2/open-math-agents/pull/41783)
+
 ### MathOverflow 320470 · Divisibility of a Legendre-symbol determinant
 
 For every odd prime `p` and integers `c,d` with Legendre symbol `χₚ(d)=−1`, the determinant of the matrix with entries `χₚ(i²+cij+dj²)` for `0≤i,j<p` is divisible by `(p−1)²`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20320470%20-%20Divisibility%20of%20a%20Legendre-symbol%20determinant.lean) · [Merged PR #36233](https://github.com/lefttosolve2/open-math-agents/pull/36233)
@@ -596,6 +600,10 @@ On the extended real line, the meet of the topological funcoid and the principal
 ### Porton’s reloid operator · A counterexample to idempotence
 
 For a countable endo-reloid `f` built from a directed ray and a sequence of entrances, the join `S(f)` of its finite powers satisfies `S(S(f))≠S(f)`. In the same example `S(f)∘S(f)≠S(f)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/Porton%20-%20Non-idempotence%20for%20reloids.lean) · [Merged PR #20260](https://github.com/lefttosolve2/open-math-agents/pull/20260)
+
+### Van der Waerden W(3,17) · Even palindromic coloring with a red central pair
+
+Every palindromic red–blue coloring of positions `0` through `279` with the central pair red contains either a red three-term arithmetic progression or a blue seventeen-term arithmetic progression. This proves the first case of the length-280 exclusion. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/Van%20der%20Waerden%20W(3%2C17)%20-%20Even%20palindromic%20coloring%20with%20a%20red%20central%20pair.lean) · [Merged PR #48354](https://github.com/lefttosolve2/open-math-agents/pull/48354)
 
 ## Reductions
 
