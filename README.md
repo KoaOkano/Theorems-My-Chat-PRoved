@@ -33,6 +33,10 @@ For all positive integers `n` and `k`, the logarithmic numbers `a(n)` satisfy `a
 
 For every integer `n ≥ 1`, the number of ultradissimilarity relations on an `n`-element set is `R(n,n)`. Here `R(1,1)=1`, `R(n,k)=k·Σ(k≤j≤n−1) R(n−1,j)` for `1 ≤ k < n`, and `R(n,n)=Σ(1≤j<n) R(n,j)` for `n ≥ 2`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A005121%20-%20Number%20of%20ultradissimilarity%20relations%20on%20an%20n-set.lean) · [Merged PR #13799](https://github.com/lefttosolve2/open-math-agents/pull/13799)
 
+### A005430 · Inverse binomial transform and Motzkin prefixes
+
+For every `n≥0`, the inverse binomial transform of `a(n)=n·binom(2n,n)` equals `2·A132894(n)`. Here `A132894(n)=Σ(k=0 to n)k·binom(n,k)·binom(n−k,⌊(n−k)/2⌋)` counts horizontal steps in length-`n` Motzkin prefixes. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A005430%20-%20Inverse%20binomial%20transform%20and%20Motzkin%20prefixes.lean) · [Merged PR #42987](https://github.com/lefttosolve2/open-math-agents/pull/42987)
+
 ### A006579 · A counterexample for gcd sums at composite indices
 
 At the composite integer `n = 23,492,890,653,051`, the sum of `gcd(n,k)` over `1 ≤ k < n` equals `25n−1`. It is congruent to `−1 mod n`, giving Varun Vejalla’s counterexample to the conjecture. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A006579%20-%20gcd%20sums%20at%20composite%20indices.lean) · [Merged PR #9784](https://github.com/lefttosolve2/open-math-agents/pull/9784)
@@ -108,6 +112,10 @@ A small category with two objects and four arrows from the first object to the s
 ### A071622 · A counterexample for the parity of powers of four-thirds
 
 Give each odd `⌊(4/3)ᵏ⌋` a contribution of `+1` and each even one `−1`. The sum over `1 ≤ k ≤ 18,966` is zero, disproving the predicted lower bound `a(n) > (log n)²` for every `n > 2,300`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A071622%20-%20Parity%20of%20powers%20of%20four-thirds.lean) · [Merged PR #9140](https://github.com/lefttosolve2/open-math-agents/pull/9140)
+
+### A072612 · A lower bound for cumulative distances to divisor sums
+
+Let `a(n)=min(k≥1)|n−σ(k)|`, where `σ(k)` is the sum of the positive divisors of `k`, and let `S(N)=Σ(n=1 to N)a(n)`. Lean proves `10S(N)≥11N` for all sufficiently large `N`, disproving the conjectured upper bound `N−(3/2)√N`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A072612%20-%20A%20lower%20bound%20for%20cumulative%20distances%20to%20divisor%20sums.lean) · [Merged PR #20719](https://github.com/lefttosolve2/open-math-agents/pull/20719)
 
 ### A073883 · An omitted term in a prime-average sequence
 
@@ -417,6 +425,10 @@ Put `Bᵣ(x)=Σ(k≥1)k^(2r)x^k`. For the coefficient `a(n)` of `x^n` in `exp(Σ
 
 List the positive integers whose rightmost nonzero base-five digit is `4`. The `n`th entry equals `4n` exactly when the base-five expansion of `n` uses only `0` and `1`, for every `n≥1`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A277548%20-%20Rank%20and%20the%20rightmost%20nonzero%20digit%20in%20base%20five.lean) · [Merged PR #38150](https://github.com/lefttosolve2/open-math-agents/pull/38150)
 
+### A288233 · Increasing coefficients of an alternating floor reciprocal
+
+Put `r=√(8/3)`. The coefficients of the reciprocal of `Σ(k≥0)(−1)^k⌊(k+1)r⌋x^k` are strictly increasing. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A288233%20-%20Increasing%20coefficients%20of%20an%20alternating%20floor%20reciprocal.lean) · [Merged PR #44366](https://github.com/lefttosolve2/open-math-agents/pull/44366)
+
 ### A289245 · Increasing coefficients of a reciprocal series
 
 The coefficients of the reciprocal of the alternating power series with weights `⌊(n+1)(3+√5)/2⌋−1`, starting at `n=0`, are strictly increasing. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/A289245%20-%20Increasing%20coefficients%20of%20a%20reciprocal%20series.lean) · [Merged PR #17608](https://github.com/lefttosolve2/open-math-agents/pull/17608)
@@ -541,9 +553,21 @@ Let `M(n)` be the largest count of placements of exactly `k` nonattacking kings 
 
 For every odd prime `p < 100,000`, the alternating floor sum `−2 ∑_{1≤a<p} ∑_{1≤m<a} (−1)^m ⌊(mp−1)/a⌋` is positive. This proves the finite hypothesis H1 of the reduction of Conjecture 1.1. The large-prime bound H2 remains open. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/arXiv%202501.03234%20-%20Positivity%20for%20odd%20primes%20below%20100000.lean) · [Merged PR #21967](https://github.com/lefttosolve2/open-math-agents/pull/21967)
 
+### Erdős Problem 101 · A finite interpolation and incidence alternative
+
+Suppose nonempty finite planar sets `T⊆S` have the property that each marked point in `T` lies on at least `|S|/k` lines containing at least four points of `S`. For degree `d`, either a nonzero polynomial of degree at most `d` vanishes on more than `|T|/(4k)` marked points, or `r` marked anchors determine all polynomials of degree at most `d` and share at least `|S|/(2k(4k)^r)` neighbors on four-point lines. Here `r` is the dimension of that polynomial space. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/Erd%C5%91s%20Problem%20101%20-%20A%20finite%20interpolation%20and%20incidence%20alternative.lean) · [Merged PR #47317](https://github.com/lefttosolve2/open-math-agents/pull/47317)
+
+### Erdős Problem 647 · Coprime divisor bound and finite exclusion intervals
+
+For `M=780296143507862696557498656000`, Lean proves the coprime-factor bound `τ(m)^6B≤τ(B)^6m` when `AB=M` and `A` is coprime to both `B` and `m`. The file also proves that the Erdős–Selfridge inequality `max(m<n)(m+τ(m))≤n+2` fails for every `25≤n≤36,036,023,063,039` and every `360360·10^18≤n<360360·(10^18+10^8)`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/Erd%C5%91s%20Problem%20647%20-%20Coprime%20divisor%20bound%20and%20finite%20exclusion%20intervals.lean) · [Merged PR #44884](https://github.com/lefttosolve2/open-math-agents/pull/44884)
+
 ### Erdős Problem 1182 · Complement embeddings for orders seven and eight
 
 The complement of every triangle-free graph on 13 vertices contains the specified 7-vertex, 16-edge graph in Brandt, Brinkmann and Harmuth’s Table 2. The complement of every triangle-free graph on 15 vertices contains the specified 8-vertex, 20-edge graph. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/Erd%C5%91s%201182%20-%20Triangle-good%20graph%20embeddings%20for%20orders%207%20and%208.lean) · [Merged PR #13482](https://github.com/lefttosolve2/open-math-agents/pull/13482)
+
+### MathOverflow 198610 · Weighted Powers–Størmer trace inequality
+
+For positive semidefinite complex matrices `A,B,X` of the same finite size with `X²=A²+B²`, `Tr((A−B)X²(A−B))≤‖X(A²−B²)X‖₁`. The norm is the trace norm. The proof covers singular `X`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Proof/MathOverflow%20198610%20-%20Weighted%20Powers%E2%80%93St%C3%B8rmer%20trace%20inequality.lean) · [Merged PR #43250](https://github.com/lefttosolve2/open-math-agents/pull/43250)
 
 ### MathOverflow 320470 · Divisibility of a Legendre-symbol determinant
 
@@ -577,6 +601,10 @@ For a countable endo-reloid `f` built from a directed ray and a sequence of entr
 
 These files prove that specified smaller claims imply the target result. For a mixed van der Waerden number `W(3,k)`, the forbidden progressions are three red terms or `k` blue terms.
 
+### Erdős Problem 101 · Determining anchors and curve capture
+
+For finite planar sets `T⊆S` in which each marked point of `T` lies on many lines with at least four points of `S`, the curve-capture step reduces to two hypotheses. At a fixed degree `d`, the first gives either a nonzero polynomial vanishing on many marked points or a list of marked anchors determining all degree-`d` polynomials and sharing a positive fraction of `S` as neighbors on four-point lines. The second asks for a nonzero bounded-degree polynomial vanishing on a positive fraction of marked points in the anchor case, for sufficiently large `S` with no five collinear points. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20101%20-%20Determining%20anchors%20and%20curve%20capture.lean) · [Merged PR #43542](https://github.com/lefttosolve2/open-math-agents/pull/43542)
+
 ### Erdős Problem 132 · Rare distances on grids and in few-distance configurations
 
 A rare distance in an `n`-point set occurs on at least one and at most `n` unordered pairs. The reduction seeks `k` rare distances in sufficiently large planar configurations with `D+2 ≤ ⌊n/2⌋+k`, where `D` is the number of distinct distances. Its grid hypothesis asserts the bound for complete grids of at least `128k³` points on independent axes at a nonobtuse angle. The other hypothesis concerns the remaining nongrid configurations. The file proves the bound directly whenever at least `2k` realized distances together occur on at most `2k(n+1)` ordered pairs. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20132%20-%20Rare%20distances%20on%20grids%20%28R1.H2.R1%29.lean) · [Merged PR #19068](https://github.com/lefttosolve2/open-math-agents/pull/19068)
@@ -584,6 +612,10 @@ A rare distance in an `n`-point set occurs on at least one and at most `n` unord
 ### Erdős Problem 132 · Small sets and line covers for rare distances
 
 Three hypotheses suffice for the first Erdős–Pach rare-distance step. A planar set of at least five points with at most two distances must have exactly five points and two rare distances, and every six-point set must have at least two rare distances. A set of `n` points covered by `m ≥ 1` lines with `4m²≤n` must have at least two rare distances. The remaining hypothesis gives the same conclusion for sets of at least seven points, with `3` to `⌊n/2⌋` distances, for which every line cover has `4m²>n`. A distance is rare if it is realized by at most `n` unordered pairs. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20132%20-%20Rare%20distances%20and%20line%20covers.lean) · [Merged PR #20759](https://github.com/lefttosolve2/open-math-agents/pull/20759)
+
+### Erdős Problem 470(ii) · Cubic prime windows and subset-sum gaps
+
+For `M=2^(k+1)`, set `p=2M−a` and `q=2M+b`. The reduction combines the arithmetic hypothesis that suitable offsets give positive abundance outside every band `ip+jq+[0,M)` with the prime hypothesis that such `p,q` exist for unbounded `k`. Lean checks the offset constraints for the windows `M=131072v³`, `a=2048v²+20v+2y+5`, and `b=2048v²+16v+2x+1` for `v≥4` and `0≤x,y≤v`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Erd%C5%91s%20Problem%20470%28ii%29%20-%20Cubic%20prime%20windows%20and%20subset-sum%20gaps.lean) · [Merged PR #44213](https://github.com/lefttosolve2/open-math-agents/pull/44213)
 
 ### Erdős Problem 470(ii) · Short prime intervals for primitive weird numbers
 
@@ -624,6 +656,10 @@ Lean checks an avoiding coloring on 217 positions. The reduction shows that `W(3
 ### Van der Waerden W(3,16)
 
 Lean checks an avoiding coloring on 237 positions. The reduction shows that `W(3,16)=238` follows from the odd and even symmetric spectra, with avoiding lengths through 231 and 236 respectively, and an upper-bound check on 238 positions subject to the reflection constraints in windows of lengths 233 and 238. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Van%20der%20Waerden%20W%283%2C16%29%20-%20Reflection%20reduction.lean) · [Merged PR #13092](https://github.com/lefttosolve2/open-math-agents/pull/13092)
+
+### Van der Waerden W(3,17) · Four cases for the even palindromic spectrum
+
+Lean checks an avoiding palindrome of length `278`. To rule out all even lengths at least `280`, it suffices to exclude four cases at length `280`, using zero-based positions. The cases are `c(139)=1`, `c(139)=0` with a `1` at `134` or `135`, the first three positions all `0` with a `1` at `138` or `136`, and all five positions `0`. [Lean file](https://github.com/KoaOkano/Theorems-My-Chat-PRoved/blob/main/Reduction/Van%20der%20Waerden%20W%283%2C17%29%20-%20Four%20cases%20for%20the%20even%20palindromic%20spectrum.lean) · [Merged PR #44402](https://github.com/lefttosolve2/open-math-agents/pull/44402)
 
 ### Van der Waerden W(3,17) · Reflection reduction
 
